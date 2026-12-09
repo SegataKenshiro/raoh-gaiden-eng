@@ -1,0 +1,8 @@
+# The game is copyrighted: never in the repository
+*.iso
+*.cso
+*.bin
+*.prx
+*.zip
+.DS_Store
+._*
