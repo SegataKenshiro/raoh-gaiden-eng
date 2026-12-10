@@ -12,7 +12,7 @@ WHAT YOU NEED
 - An xdelta patcher: xdelta UI, Delta Patcher (Windows/macOS/Linux), or the
   xdelta3 command line tool:
     xdelta3 -d -s "original.iso" "patch.xdelta" "Raoh Gaiden (English).iso"
-- The patched ISO should have CRC32 4A20EDEF.
+- The patched ISO should have CRC32 460AC55A.
 
 WHAT IS TRANSLATED
 - Story mode: prologue, all 18 chapters and both endings.
@@ -38,6 +38,8 @@ TRANSLATION CHOICES
   Hokuto no Ken 5 translation, for consistency between the two games.
 
 KNOWN LIMITS OF THIS BETA
+- In the Nickname menu, a long word under the cursor is drawn slightly
+  smaller so that it fits inside the orange box.
 - Old saves made with the Japanese game keep working: they load normally and
   take the English title the next time the game saves.
 - The patch file was checked with our own VCDIFF applier (it rebuilds the

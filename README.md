@@ -29,7 +29,7 @@ command line tool:
 xdelta3 -d -s "original.iso" "patch.xdelta" "Raoh Gaiden (English).iso"
 ```
 
-The patched ISO should have CRC32 `4A20EDEF`.
+The patched ISO should have CRC32 `460AC55A`.
 
 ## What is translated
 
@@ -55,6 +55,8 @@ The patched ISO should have CRC32 `4A20EDEF`.
 
 ## Known limits of this beta
 
+- In the Nickname menu, a long word under the cursor is drawn slightly smaller so that it fits
+  inside the orange box.
 - Old saves made with the Japanese game keep working: they load normally and take the English
   title the next time the game saves.
 - The patch file was checked with our own VCDIFF applier (it rebuilds the patched ISO byte for
